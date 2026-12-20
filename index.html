@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>课程背诵 · 史纲 · 思修 · 军理 · 马原</title>
-    <meta name="description" content="公开的史纲、思修、军事理论与马原背诵工具。">
+    <title>课程背诵 · 史纲 · 思修 · 军理 · 马原 · 习概</title>
+    <meta name="description" content="公开的史纲、思修、军事理论、马原与习概背诵工具。">
     <script src="https://cdn.tailwindcss.com"></script>
     <script src="https://d3js.org/d3.v7.min.js"></script>
     <style>
@@ -130,7 +130,7 @@
         <div class="max-w-7xl mx-auto px-4 py-4 flex justify-between items-center gap-4">
             <div class="flex items-center gap-3 min-w-0">
                 <div id="brand-icon" class="w-8 h-8 bg-yellow-400 rounded-full flex items-center justify-center text-red-900 font-black shadow-inner shrink-0">习</div>
-                <h1 class="text-xl font-bold tracking-widest truncate">课程背诵 <span class="text-xs text-yellow-300 font-normal">史纲 · 思修 · 军理 · 马原</span></h1>
+                <h1 class="text-xl font-bold tracking-widest truncate">课程背诵 <span class="text-xs text-yellow-300 font-normal">史纲 · 思修 · 军理 · 马原 · 习概</span></h1>
             </div>
             <div id="subject-summary" class="text-xs text-red-200 opacity-90 hidden sm:block shrink-0">中国近现代史纲要</div>
         </div>
@@ -167,6 +167,7 @@
     <script src="sixiang-data.js"></script>
     <script src="junshi-data.js"></script>
     <script src="mayuan-data.js"></script>
+    <script src="xigai-data.js"></script>
     <script>
         window.onerror = function(msg, url, line) {
             console.error('错误:', msg, '行号:', line);
@@ -407,6 +408,7 @@
         SUBJECTS.sixiang = SIXIANG_SUBJECT;
         SUBJECTS.junshi = JUNSHI_SUBJECT;
         SUBJECTS.mayuan = MAYUAN_SUBJECT;
+        SUBJECTS.xigai = XIGAI_SUBJECT;
         const subjectOrder = Object.keys(SUBJECTS);
         const modeClass = 'mode-btn px-3 py-1.5 rounded-md text-sm font-bold transition whitespace-nowrap';
         const initialSubjectParam = new URLSearchParams(window.location.search).get('subject');
